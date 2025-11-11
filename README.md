@@ -1,58 +1,22 @@
 # coc-project-calculator-simulator
 
-#include <stdio.h>   // Include standard input-output header file
+This project is a simple calculator program 
+created in the C programming language. It
+allows users to perform basic arithmetic operations
+such as addition, subtraction, multiplication, and 
+division through a console-based interface. The 
+program accepts two numbers as input and lets the 
+user select the desired operation. It includes input
+validation to handle errors like division by zero,
+making it reliable and user-friendly. Key features 
+of this project include:
 
-int main() {
-    char operator;      // Variable to store the operator (+, -, *, /, %)
-    double num1, num2;  // Variables to store two numbers
+Use of conditional statements (if-else or switch-case) to perform the selected operation
 
-    // Display welcome message
-    printf("***** Simple Calculator *****\n");
+Modular code organization using functions for clarity and reusability
 
-    // Ask the user to enter an operator
-    printf("Enter an operator (+, -, *, /, %): ");
-    scanf(" %c", &operator);  // The space before %c helps ignore any leftover newline character
+Robust input handling using scanf
 
-    // Ask the user to enter two operands (numbers)
-    printf("Enter two numbers: ");
-    scanf("%lf %lf", &num1, &num2);
+Display of results immediately after computation
 
-    // Perform the calculation based on the operator entered
-    switch (operator) {
-        case '+':
-            printf("Result: %.2lf + %.2lf = %.2lf\n", num1, num2, num1 + num2);
-            break;
-
-        case '-':
-            printf("Result: %.2lf - %.2lf = %.2lf\n", num1, num2, num1 - num2);
-            break;
-
-        case '*':
-            printf("Result: %.2lf * %.2lf = %.2lf\n", num1, num2, num1 * num2);
-            break;
-
-        case '/':
-            // Check for division by zero
-            if (num2 != 0)
-                printf("Result: %.2lf / %.2lf = %.2lf\n", num1, num2, num1 / num2);
-            else
-                printf("Error! Division by zero is not allowed.\n");
-            break;
-
-        case '%':
-            // Modulus works only with integers
-            if ((int)num2 != 0)
-                printf("Result: %d %% %d = %d\n", (int)num1, (int)num2, (int)num1 % (int)num2);
-            else
-                printf("Error! Division by zero is not allowed.\n");
-            break;
-
-        default:
-            // If an invalid operator is entered
-            printf("Error! Invalid operator.\n");
-    }
-
-    // End of the program
-    printf("*****************************\n");
-    return 0;  // Return 0 means program executed successfully
-}
+This project is ideal for beginners to practice fundamental C programming concepts and understand control flow structures effectively
